@@ -40,8 +40,8 @@ window.onscroll = () => {
 /*=================== scroll reveal animation ====================*/
 ScrollReveal({
     distance: '80px',
-    duration: 2000,
-    delay: 200
+    duration: 1500,
+    delay: 50
 });
 
 ScrollReveal().reveal('.heading', { origin: 'top' });
